@@ -8,6 +8,7 @@ if fuel_type == "petrol":
 
 total = quantity * price_per_litre
 
+print("--fuel details--")
 print("fuel type:", fuel_type)
 print("quantity in litres:", quantity,"litres")
 print("total amount:Rs",total)
